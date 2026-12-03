@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BIZORA — Toko fashion dengan beragam model dan warna pakaian.">
+  <meta name="theme-color" content="#173b35">
+  <title>BIZORA | Fashion untuk Setiap Gaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="BIZORA, kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">B</span><span>BIZORA<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#kontak" class="nav-cta">Hubungi Kami</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> FASHION FOR EVERY MOMENT</p>
+          <h1>Temukan gaya,<br><em>tunjukkan</em> ceritamu.</h1>
+          <p class="hero-description">BIZORA menghadirkan beragam pilihan pakaian dengan model dan warna yang bisa disesuaikan dengan gaya sehari-hari.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#produk">Jelajahi Koleksi <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#tentang">Kenali BIZORA</a>
+          </div>
+          <div class="hero-note"><span class="note-star" aria-hidden="true">✳</span><span>Banyak pilihan model,<br>warna untuk setiap gaya.</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1000&q=85" alt="Kotak hadiah berbungkus rapi dengan pita untuk inspirasi hampers">
+          </div>
+          <div class="floating-card"><span class="floating-icon" aria-hidden="true">✦</span><span><strong>Find your style</strong><small>Everyday fashion</small></span></div>
+          <span class="visual-caption">YOUR STYLE · YOUR STORY</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Keunggulan BIZORA">
+      <div class="container trust-items">
+        <span>✳ Banyak pilihan model</span><span>✳ Pilihan warna beragam</span><span>✳ Gaya untuk setiap momen</span>
+      </div>
+    </section>
+
+    <section class="section products-section" id="produk">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">BIZORA COLLECTION</p><h2>Pilih outfit<br>sesuai <em>gayamu.</em></h2></div>
+          <p class="section-intro">Mulai dari atasan hingga bawahan, temukan pilihan pakaian dengan beragam model dan warna dalam satu tempat.</p>
+        </div>
+        <div class="filter-bar" aria-label="Filter kategori pakaian">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Semua</button>
+          <button class="filter-button" type="button" data-filter="atasan" aria-pressed="false">Atasan</button>
+          <button class="filter-button" type="button" data-filter="outer" aria-pressed="false">Outer</button>
+          <button class="filter-button" type="button" data-filter="bawahan" aria-pressed="false">Bawahan</button>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-category="atasan">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85" alt="Kaos kasual polos untuk gaya sehari-hari" loading="lazy"></div>
+            <div class="product-meta"><span>01 / ATASAN</span><span>CASUAL</span></div>
+            <h3>Kaos Basic</h3><p>Kaos simpel dan nyaman untuk dipadukan dengan berbagai outfit.</p>
+            <div class="color-options"><span>Warna:</span><i class="swatch swatch-black" title="Hitam"></i><i class="swatch swatch-white" title="Putih"></i><i class="swatch swatch-sage" title="Sage"></i><i class="swatch swatch-navy" title="Navy"></i></div>
+            <div class="product-bottom"><strong>Mulai Rp65.000</strong><a href="#kontak" data-product="Kaos Basic">Pilih <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card" data-category="atasan">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=85" alt="Kemeja kasual lengan panjang" loading="lazy"></div>
+            <div class="product-meta"><span>02 / ATASAN</span><span>SMART CASUAL</span></div>
+            <h3>Kemeja Casual</h3><p>Model versatile untuk tampilan rapi, santai, atau semi-formal.</p>
+            <div class="color-options"><span>Warna:</span><i class="swatch swatch-blue" title="Biru"></i><i class="swatch swatch-white" title="Putih"></i><i class="swatch swatch-beige" title="Beige"></i><i class="swatch swatch-black" title="Hitam"></i></div>
+            <div class="product-bottom"><strong>Mulai Rp125.000</strong><a href="#kontak" data-product="Kemeja Casual">Pilih <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card" data-category="outer">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=85" alt="Hoodie kasual untuk tampilan santai" loading="lazy"></div>
+            <div class="product-meta"><span>03 / OUTER</span><span>COMFY</span></div>
+            <h3>Hoodie</h3><p>Outer nyaman untuk aktivitas santai dan gaya streetwear.</p>
+            <div class="color-options"><span>Warna:</span><i class="swatch swatch-grey" title="Abu-abu"></i><i class="swatch swatch-black" title="Hitam"></i><i class="swatch swatch-cream" title="Cream"></i><i class="swatch swatch-maroon" title="Maroon"></i></div>
+            <div class="product-bottom"><strong>Mulai Rp159.000</strong><a href="#kontak" data-product="Hoodie">Pilih <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card" data-category="atasan">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1564257577-0a1b7a7a1a2a?auto=format&fit=crop&w=800&q=85" alt="Blus wanita dengan potongan modern" loading="lazy"></div>
+            <div class="product-meta"><span>04 / ATASAN</span><span>DAILY LOOK</span></div>
+            <h3>Blouse</h3><p>Blouse dengan tampilan manis untuk kegiatan harian maupun acara santai.</p>
+            <div class="color-options"><span>Warna:</span><i class="swatch swatch-white" title="Putih"></i><i class="swatch swatch-pink" title="Dusty pink"></i><i class="swatch swatch-beige" title="Beige"></i><i class="swatch swatch-black" title="Hitam"></i></div>
+            <div class="product-bottom"><strong>Mulai Rp110.000</strong><a href="#kontak" data-product="Blouse">Pilih <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card" data-category="bawahan">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=85" alt="Celana jeans untuk outfit kasual" loading="lazy"></div>
+            <div class="product-meta"><span>05 / BAWAHAN</span><span>ESSENTIAL</span></div>
+            <h3>Celana Jeans</h3><p>Item andalan yang mudah dipadukan dengan kaos, kemeja, atau outer.</p>
+            <div class="color-options"><span>Warna:</span><i class="swatch swatch-blue" title="Blue denim"></i><i class="swatch swatch-black" title="Hitam"></i><i class="swatch swatch-grey" title="Abu-abu"></i></div>
+            <div class="product-bottom"><strong>Mulai Rp179.000</strong><a href="#kontak" data-product="Celana Jeans">Pilih <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card" data-category="outer">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=85" alt="Jaket outerwear untuk melengkapi penampilan" loading="lazy"></div>
+            <div class="product-meta"><span>06 / OUTER</span><span>STATEMENT</span></div>
+            <h3>Jaket</h3><p>Lapisan tambahan untuk membuat tampilan lebih berkarakter.</p>
+            <div class="color-options"><span>Warna:</span><i class="swatch swatch-black" title="Hitam"></i><i class="swatch swatch-olive" title="Olive"></i><i class="swatch swatch-beige" title="Beige"></i><i class="swatch swatch-blue" title="Biru"></i></div>
+            <div class="product-bottom"><strong>Mulai Rp189.000</strong><a href="#kontak" data-product="Jaket">Pilih <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <p class="demo-note">*Jenis produk, harga, dan pilihan warna merupakan contoh katalog untuk proyek sekolah. Stok dan ukuran perlu dikonfirmasi.</p>
+      </div>
+    </section>
+
+    <section class="about-section section" id="tentang">
+      <div class="container about-grid">
+        <div class="about-image"><img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1000&q=85" alt="Proses menyiapkan dan membungkus hadiah"></div>
+        <div class="about-copy">
+          <p class="eyebrow">A LITTLE ABOUT US</p>
+          <h2>Bukan sekadar pakaian.<br>Ini tentang <em>ekspresi diri.</em></h2>
+          <p>BIZORA adalah konsep toko fashion yang menyediakan beragam jenis pakaian untuk membantu setiap orang menemukan gaya yang terasa nyaman dan sesuai kepribadian.</p>
+          <p>Kami menghadirkan pilihan atasan, outer, dan bawahan dengan variasi warna agar pelanggan lebih leluasa memadukan outfit.</p>
+          <div class="about-points"><div><strong>01</strong><span>Pilihan model beragam</span></div><div><strong>02</strong><span>Variasi warna menarik</span></div><div><strong>03</strong><span>Mudah dipadukan</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials-section" id="testimoni">
+      <div class="container">
+        <div class="section-heading testimonial-heading"><div><p class="eyebrow">KIND WORDS</p><h2>Cerita dari<br><em>penerima bahagia.</em></h2></div><p class="section-intro">Contoh tampilan ulasan untuk memperlihatkan pengalaman berbelanja pelanggan.</p></div>
+        <div class="testimonial-grid">
+          <figure class="quote-card"><div class="quote-stars" aria-label="5 dari 5 bintang">★★★★★</div><blockquote>“Pilihan model dan warnanya beragam, jadi gampang cari outfit yang cocok.”</blockquote><figcaption><span class="avatar">A</span><span><strong>Amelia</strong><small>Contoh testimoni</small></span></figcaption></figure>
+          <figure class="quote-card"><div class="quote-stars" aria-label="5 dari 5 bintang">★★★★★</div><blockquote>“Koleksinya punya pilihan atasan dan outer yang mudah dipadukan.”</blockquote><figcaption><span class="avatar">R</span><span><strong>Raka</strong><small>Contoh testimoni</small></span></figcaption></figure>
+          <figure class="quote-card"><div class="quote-stars" aria-label="5 dari 5 bintang">★★★★★</div><blockquote>“Desainnya simpel dan cocok dipakai untuk aktivitas sehari-hari.”</blockquote><figcaption><span class="avatar">N</span><span><strong>Nadia</strong><small>Contoh testimoni</small></span></figcaption></figure>
+        </div>
+        <p class="demo-note">*Testimoni di atas bersifat ilustratif, bukan ulasan pelanggan nyata.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="gallery-heading"><div><p class="eyebrow">THE LITTLE DETAILS</p><h2 id="gallery-title">Dibuat untuk <em>dibagikan.</em></h2></div><p>Inspirasi outfit dan pilihan gaya dari koleksi BIZORA.</p></div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80" alt="Kotak hadiah dengan pita" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=80" alt="Rangkaian hadiah untuk perayaan" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=700&q=80" alt="Paket hadiah dalam kemasan" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=700&q=80" alt="Persiapan hadiah dengan teliti" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="kontak">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">LET'S MAKE IT SPECIAL</p><h2>Sudah punya outfit<br>yang ingin kamu <em>temukan?</em></h2><p class="contact-description">Tanyakan jenis pakaian, warna, ukuran, atau ketersediaan produk melalui formulir di bawah ini.</p><div class="contact-detail"><span>EMAIL</span><a href="mailto:hello@bizora.example">hello@bizora.example</a></div><div class="contact-detail"><span>LOKASI</span><p>Balikpapan, Kalimantan Timur (contoh lokasi)</p></div></div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Nama</label><input id="name" name="name" type="text" placeholder="Nama kamu" required minlength="2">
+          <label for="email">Alamat email</label><input id="email" name="email" type="email" placeholder="nama@email.com" required>
+          <label for="package">Produk yang diminati</label><select id="package" name="package" required><option value="">Pilih paket</option><option>Kaos Basic</option><option>Kemeja Casual</option><option>Hoodie</option><option>Blouse</option><option>Celana Jeans</option><option>Jaket</option><option>Produk lainnya</option></select>
+          <label for="message">Pesan</label><textarea id="message" name="message" rows="4" placeholder="Tulis warna, ukuran, dan pertanyaan produk..." required minlength="10"></textarea>
+          <button class="button button-primary form-submit" type="submit">Kirim Pesan <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <small class="form-note">Formulir demo: pesan tidak dikirim ke server. Hubungkan ke layanan formulir sebelum digunakan secara nyata.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="brand footer-brand" href="#beranda"><span class="brand-mark" aria-hidden="true">B</span><span>BIZORA<span class="brand-dot">.</span></span></a><p>Your style, your story.</p><a href="#beranda" class="back-top">Kembali ke atas ↑</a></div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> BIZORA. Hak cipta dilindungi.</span><span>Website proyek Ujian Praktik Informatika XII</span></div>
+  </footer>
+</body>
+</html>
